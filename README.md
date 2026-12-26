@@ -1,8 +1,8 @@
 # motion-matching
 
-A real-time motion matching character controller. [(Video)](https://www.youtube.com/watch?v=CFHZwie232Y)
+A real-time motion matching character controller.
 
-<img src="./demo.png">
+<a href="https://www.youtube.com/watch?v=CFHZwie232Y"><img src="./demo.png"></a>
 
 ```bash
 PYTHONPATH=src uv run scripts/run.py
